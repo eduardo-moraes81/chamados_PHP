@@ -27,4 +27,5 @@ $pageTitle = $pageTitle ?? 'Chamados';
         <a href="novo.php" class="btn-novo" aria-label="Novo chamado"><?= icone('plus', 20) ?></a>
     </div>
 </header>
-<main class="container">
+<main class="container"> <!-- Conteúdo principal -->
+    
